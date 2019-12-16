@@ -1,2 +1,2 @@
-# Default player permissions:
-# Default op permissions:
+## Default player permissions:
+## Default op permissions:
