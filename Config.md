@@ -1,5 +1,5 @@
-![1US-vv6IEssHXeCk-B7E6fMpX7zW](http://drive.google.com/uc?export=view&id=YdMPY)
-### Configuration commands
+![](https://drive.google.com/uc?export=view&id=1US-vv6IEssHXeCk-B7E6fMpX7zWYdMPY)
+### Commands
 * **`/maxHomes <number>`** Change the max number of homes per player.
 * **`/maxRentedDays <number>`** Change the max days you can rent a shop.
 * **`/maxJobs <number>`** Change the max number of joined jobs per player.
