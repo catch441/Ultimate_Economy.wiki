@@ -12,5 +12,5 @@ Available languages:
 >  cs CZ <p>
 >  fr FR <p>
 >  zh CN <p>
->  ru RU
+>  ru RU <p>
 >  es ES
