@@ -4,7 +4,7 @@
 * **`/maxRentedDays <number>`** Change the max days you can rent a shop.
 * **`/maxJobs <number>`** Change the max number of joined jobs per player.
 * **`/maxJoinedTowns <number>`** Change the max number of joined towns per player.
-* **`ue-homes <true/false>`** Enables/disables the homes from Ultimate_Economy. Needs a restart.
+* **`/ue-homes <true/false>`** Enables/disables the homes from Ultimate_Economy. Needs a restart.
 * **`/ue-language <language> <country>`** Change the language of the plugin.
 
 Available languages:
