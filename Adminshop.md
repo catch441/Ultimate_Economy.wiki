@@ -4,6 +4,9 @@
 * **`/shop <shopname>`** You can only open a shop if the shop has the same name then a job and you joined this job. 
 
 e.x. Shopname: Miner | Jobname: Miner
+
+***
+
 ### Admin Commands
 Make sure that the name does not contain a "_".
 
