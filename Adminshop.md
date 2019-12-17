@@ -1,5 +1,10 @@
 ![](https://drive.google.com/uc?export=view&id=1aDjKrPpoz-jGhpZSqbSHwBAtqjuJcy1B)
+### Player Commands
+* **`/shopList`** This command lists all available adminshops.
+* **`/shop <shopname>`** You can only open a shop if the shop has the same name then a job and you joined this job. 
 
+e.x. Shopname: Miner | Jobname: Miner
+### Admin Commands
 Make sure that the name does not contain a "_".
 
 *  **`/adminshop create <shopname> <size (9,18,27...)>`** The size have to be a multible of 9.
