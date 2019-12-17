@@ -17,7 +17,7 @@ https://docs.google.com/spreadsheets/d/1vrSGS5OxchU4qs8NFbk-ri8cFwet9WYDfHB4Xmb-
 - [Adminshops](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop)
 - [Playershops](https://github.com/catch441/Ultimate_Economy/wiki/Playershop)
 - [Rentable Playershops](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop)
-- Moneysystem
+- [Moneysystem](https://github.com/catch441/Ultimate_Economy/wiki/Moneysystem)
 - [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 - [Jobsystem](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)  with custom jobs
 - [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
