@@ -1,6 +1,6 @@
 ![](https://drive.google.com/uc?export=view&id=1aDjKrPpoz-jGhpZSqbSHwBAtqjuJcy1B)
 
-Make sure that the name does not contains a "_".
+Make sure that the name does not contain a "_".
 
 *  **`/adminshop create <shopname> <size (9,18,27...)>`** The size have to be a multible of 9.
 *  **`/adminshop delete <shopname>`** Deletes a shop.
