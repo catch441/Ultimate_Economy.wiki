@@ -10,7 +10,7 @@ Make sure that the name does not contain a "_".
 * **`/adminshop changeProfession <shopname> <profession>`** Changes the profession of a shopvillager.
 ### Shop editor
 A gui with which you can add the items without commands. Only have to use the addSpawner for spawners.
-* **`/adminshop editShop <shopname>`** Opens the shop editor GUI.
+* **`/adminshop editShop <shopname>`** Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI).
 ### Editor commands
 Or you can use this commands to edit the shop
 * **`/adminshop addItem <shopname> <material> <slot> <amount> <sellPrice> <buyPrice>`** Adds a item to the shop. If you only want to set your item for offer, set buyPrice = 0 and vice versa.
