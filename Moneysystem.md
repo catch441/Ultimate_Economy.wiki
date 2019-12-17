@@ -8,4 +8,4 @@
 
 ### Admin Commands
 * **`/giveMoney <player> <amount>`**
-Gives a player money without taking money from other players. The amount can be positive or negativ. With a negative amount you can removemoney from a player.
+Gives a player money without taking money from other players. The amount can be positive or negativ. With a negative amount you can remove money from a player.
