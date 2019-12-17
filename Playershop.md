@@ -1,5 +1,8 @@
 ![](https://drive.google.com/uc?export=view&id=1RRgL1zUR0hVvMYVWSANIfuzsIUi5aI1n)
-### Commands
+### Admin Commands
+* **`/playershop deleteOther <shopname>`**
+The shopname is the entire name like "myshop_catch441"-
+### Player Commands
 A playershop can be created from every player everywhere. In a Ultimate_Economy Townworld the shop can only be created inside plot of a town, where the player has permissions.
 Make sure that the shop name does not contain a "_".
 * **`/playershop create <shopname> <size (9,18,27...)>`** Creates a playershop. The size has to be a multible of 9. 
