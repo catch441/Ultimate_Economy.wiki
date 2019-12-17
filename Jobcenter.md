@@ -1,4 +1,11 @@
 ![](https://drive.google.com/uc?export=view&id=1ooHz8Muz_Fw93_4ksz3gOOqyyrlosBxA)
+### Player Commands
+* **`/jobList`** Lists all available jobs.
+* **`/jobInfo <jobname>`** Lists all blocks/plants/mobs with the incomings.
+* **`/myJobs`** Lists all jobs you joined.
+
+***
+
 ### Jobcenter
 * **`/jobcenter create <name> <size (9,18,27...)>`** Creates a new jobcenter. The size have to be a multible of 9.
 * **`/jobcenter delete <name>`** Deletes a jobcenter.
