@@ -1,5 +1,4 @@
 ![](https://drive.google.com/uc?export=view&id=1Xu85AJv2zYJH_p3QxIogF_IW_xkf3RfW)
-
 ### Admin Commands
 The shopname (**shopname** = name_player)
 * **`/rentshop create <size 9,18,27...> <rentalFee per 24h> `** Creates a new shop. The size have to be a multible of 9.
