@@ -20,7 +20,7 @@ https://docs.google.com/spreadsheets/d/1vrSGS5OxchU4qs8NFbk-ri8cFwet9WYDfHB4Xmb-
 - Moneysystem
 - [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 - [Jobsystem](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)  with custom jobs
-- Homes
+- [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 - buyable spawners in Shopvillager shops
 ### Language-Files:
 Translate the messages in the file in your language and I will add it to the plugin.
