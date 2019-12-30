@@ -10,7 +10,7 @@
 * **Vault:**
 This plugin has vault support. It hooks into vault as economy plugin. If there are any problems with other plugins just tell it me.
 * **Future:**
-https://docs.google.com/spreadsheets/d/1vrSGS5OxchU4qs8NFbk-ri8cFwet9WYDfHB4Xmb-JXM/edit?usp=sharing
+https://github.com/catch441/Ultimate_Economy/projects/1
 
 ### Features:
 - Shopvillager (Villager with chest inventory) with custom items and prices
