@@ -4,10 +4,10 @@
 * [Rentshop](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop)
 * [ShopEditor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI)
 ### Jobsystem
-* Jobcenter
+* [Jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 ### Townsystem
-* Townworld
+* [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 ### Else
-* Homes
-* Config
-* FAQ
+* [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
+* [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
+* [FAQ](https://github.com/catch441/Ultimate_Economy/wiki/FAQ)
