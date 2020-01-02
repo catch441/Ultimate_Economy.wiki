@@ -8,7 +8,7 @@
 1.13
 * **Discord:** https://discord.gg/vxfJccV
 * **Vault:**
-This plugin has vault support. It hooks into vault as economy plugin. If there are any problems with other plugins just tell it me.
+This plugin has vault support. It hooks into vault as economy plugin. If there are any problems with other plugins just tell it me. Vault is optionaly.
 * **Future:**
 https://github.com/catch441/Ultimate_Economy/projects/1
 
