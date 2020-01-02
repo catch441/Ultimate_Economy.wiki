@@ -1,4 +1,9 @@
 ![](https://drive.google.com/uc?export=view&id=1US-vv6IEssHXeCk-B7E6fMpX7zWYdMPY)
+### Default
+* Max homes: 3
+* Max rented days: 14
+* Max Jobs: 2
+* Max joined towns: 1
 ### Commands
 * **`/maxHomes <number>`** Change the max number of homes per player.
 * **`/maxRentedDays <number>`** Change the max days you can rent a shop.
