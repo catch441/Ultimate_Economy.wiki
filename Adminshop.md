@@ -17,7 +17,7 @@ Make sure that the name does not contain a "_".
 * **`/adminshop resize <shopname> <newsize>`** Change the size of a shop. The size has to be a multible of 9!
 * **`/adminshop changeProfession <shopname> <profession>`** Changes the profession of a shopvillager.
 ### Shop editor
-A gui with which you can add the items without commands. Only have to use the addSpawner for spawners.
+A gui with which you can add the items without commands. You only have to use the addSpawner command for spawners.
 * **`/adminshop editShop <shopname>`** Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI).
 ### Editor commands
 Or you can use this commands to edit the shop
