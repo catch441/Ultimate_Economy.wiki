@@ -14,4 +14,4 @@
 * [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 * [FAQ](https://github.com/catch441/Ultimate_Economy/wiki/FAQ)
 * [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions)
-* [Change Log](https://github.com/catch441/Ultimate_Economy/wiki/ChangeLog)
+* [Change Log](https://github.com/catch441/Ultimate_Economy/wiki/Change-Log)
