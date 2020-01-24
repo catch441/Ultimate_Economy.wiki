@@ -18,7 +18,7 @@
 ### Changes
 * all config commands refactored to
 
-`/ue-config <language/maxHomes/homes/maxRentedDays/maxJobs/maxJoinedTowns>`
+`/ue-config <language/maxHomes/homes/maxRentedDays/maxJobs/maxJoinedTowns/extendedInteraction>`
 * player in cheative mode are now able to break spawners
 * changed job commands:
 
