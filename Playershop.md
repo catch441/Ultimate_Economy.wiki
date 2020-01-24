@@ -17,3 +17,6 @@ Make sure that the shop name does not contain a "_".
 
 ### Fill/Refill player shop:
 To fill items in your player shop sell the items to your shop. You don't have to pay for it. To see the stored items press the middle mouse button. To get back to the normal shop view press it again.
+
+### Config
+* **`/ue-config maxPlayershops <value>`** Change max playershops per player configuration.
