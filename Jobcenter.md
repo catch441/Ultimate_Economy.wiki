@@ -14,8 +14,8 @@
 Adds your created job to a JobCenterVillager. The material is for the icon in the slot. This allows you to add the same job to several jobcenters.
 * **`/jobcenter removeJob <jobcentername> <jobname>`** Removes a job from the jobcenter. If no other jobcenter has this job, then all players who joined this job will be kicked out.
 ### Jobs
-* **`/jobcenter job createJob <jobname>`** Creates a new job.
-* **`/jobcenter job delJob <jobname>`** Deletes a job and kicks all player out of the job, who joined this job.
+* **`/jobcenter job create <jobname>`** Creates a new job.
+* **`/jobcenter job delete <jobname>`** Deletes a job and kicks all player out of the job, who joined this job.
 * **`/jobcenter job addItem <jobname> <material> <price>`**
 Adds a block(or a plant like potatoes, don't confuse with the item potato) to a job. When you break this block, you earn money (price parameter).
 
