@@ -31,3 +31,5 @@ Can be executed by everyone. Teleports you to the townspawn of the specific town
 Can be executed by every player. You can pay money from your account to the account of a town.
 - **`/town withdraw <townname> <amount>`**
 Can only be executed from the townowner and all coowners. Withdraws money from a town back to you.
+- **`/town changeName <old name> <new name>`**
+Can only be executed by the town owner.
