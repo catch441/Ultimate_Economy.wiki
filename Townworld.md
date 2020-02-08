@@ -12,6 +12,8 @@
 The player deletes his town. The command can only executed in a active townworld.
 - **`/town addCoOwner <townname> <playername>`**
 This command adds a player as coowner to the town. The coowner has all permissions in the town like the owner except the permission to add other coowners and to delete the town.
+- **`/town removeCoOwner <townname> <playername>`**
+Removes a player from the coOwner list.
 - **`/town changeName <old name> <new name>`**
 Can only be executed by the town owner.
 ### town owner and co owners
