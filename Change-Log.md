@@ -16,8 +16,6 @@
 * players in creative mode are able to interact with the entire townworld (all towns ans wilderness)
 * change names: 
 
-coowner etc.
-
 Town: owner -> mayor
 
 Town: coOwner -> deputy
