@@ -3,7 +3,7 @@
 `/jobcenter create <jobcenter name> <size>`  <p>
 2. Create a job <p>
 `/jobcenter job create <jobname>` 
-3. Add all blocks, mobs and fisher lootthypes to the job you want <p>
+3. Add all blocks, mobs and fisher loottypes to the job you want <p>
 `/jobcenter job addItem <jobname> <material> <price>` <p>
 `/jobcenter job addMob <jobname> <entity> <killprice>` <p>
 `/jobcenter job addFisher <jobname> <fish/treasure/junk> <price>`
