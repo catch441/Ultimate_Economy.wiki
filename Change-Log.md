@@ -1,3 +1,38 @@
+***
+
+## Version 1.2.5
+### New features
+* added command to enable/disable the interaction in the wilderness of a townworld
+
+`/ue-config wildernessInteraction <true/false>`
+* added a config to set the max number of playershops per player (default 3)
+
+`/ue-config maxPlayershops <number>`
+* added config command to change the currency text
+
+`/ue-config currency <singular> <plural>`
+* added support for Towny and Residence (and maybe more, but I tested only these plugins)
+## Changes
+* players in creative mode are able to interact with the entire townworld (all towns ans wilderness)
+* change names: 
+
+coowner etc.
+
+Town: owner -> mayor
+
+Town: coOwner -> deputy
+
+/town addCoOwner -> /town addDeputy
+
+/town removeCoOwner -> /town removeDeputy
+Plot: coOwner -> resident
+## Bug Fixes
+* fixed tab complete validation of config commands
+* fixed bug, where players can only interact with a town manager villager inventory when the player is inside the town (not joined, just inside the plots)
+* fixed internal error on /rentshop create
+* fixed shop location save coords. The coors were saved as integers, not as doubles
+* fixed a bug, where players are able to open chests in every town
+* deleted world don't throw an error on startup anymore
 
 ***
 
