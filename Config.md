@@ -14,6 +14,8 @@
 * **`/ue-config language <language> <country>`** Change the language of the plugin.
 * **`/ue-config maxPlayershops <value>`** Change max playershops per player configuration.
 * **`/ue-config extendedInteraction <true/false>`** Enable/Disable extended town interaction. Allows interaction with doors and gates for evenr player in every town.
+* **`/ue-config wildernessInteraction <true/false>`** Enable/disable interaction with the wilderness of a townworld
+* **`/ue-config currency <singular> <plural>`** Set the currency text
 
 Available languages:
 >  de DE <p>
