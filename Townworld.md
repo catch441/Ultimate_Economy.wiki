@@ -1,6 +1,7 @@
 ![](https://drive.google.com/uc?export=view&id=1OGA415FSmz3lLX86v9JGWJLRzS3Ttsux)
 ### Config
 * **`/ue-config extendedInteraction <true/false>`** Enable/Disable extended town interaction. Allows interaction with doors and gates for evenr player in every town.
+* **`/ue-config wildernessInteraction <true/false>`** Enable/Disable the interaction in the wilderness of a townworld
 ### TownWorld:
 - **`/townworld enable <worldname>`** Set a world as townworld. Now players can found towns and players cannot interact outside a town with the world.
 - **`/townworld disable <worldname>`** Disables the townworld feature of the world. All towns and ownerships get deleted.
