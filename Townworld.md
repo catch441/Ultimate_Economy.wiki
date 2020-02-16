@@ -8,7 +8,7 @@
 - **`/townworld setFoundationPrice <worldname> <price>`** Set the price a player has to pay if he found a town in the specific townworld.
 - **`/townworld setExpandPrice <worldname> <price>`** Set the price a player has to pay if he expand his town by a plot.
 ### Town:
-### Only town owner
+### Only town mayor
 - **`/town delete <townname>`**
 The player deletes his town. The command can only executed in a active townworld.
 - **`/town addDeputy <townname> <playername>`**
@@ -17,7 +17,7 @@ This command adds a player as deputy to the town. The deputy has all permissions
 Removes a player from the deputy list.
 - **`/town changeName <old name> <new name>`**
 Can only be executed by the town owner.
-### town owner and co owners
+### town mayor and deputies
 - **`/town expand <townname>`**
 The player expands his town with a new plot. A plot is a chunk. The command can only executed in a active townworld and on a chunk that is connected to your town.
 The price for the expanding gets payed from the town bank.
