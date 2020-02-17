@@ -1,5 +1,17 @@
 ***
 
+## Version 1.2.5c
+### Bug fixes
+* fixed a bug, where the plus minus switch in the shop editor is not working
+* fixed a bug, where renaming a shop throws the wrong error message
+***
+
+## Version 1.2.5b
+### Bug Fixes
+* fixed a bug, where all town commands are throwing an error message: this townworld does not exist
+*  fixed a bug with lists in the chat message
+***
+
 ## Version 1.2.5
 ### New features
 * added command to enable/disable the interaction in the wilderness of a townworld
