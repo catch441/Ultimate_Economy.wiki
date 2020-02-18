@@ -1,5 +1,10 @@
 ***
 
+## Version 1.2.5d
+### Bug fixes
+* fixed a bug, where the reset of a rentshops throws a exception
+***
+
 ## Version 1.2.5c
 ### Bug fixes
 * fixed a bug, where the plus minus switch in the shop editor is not working
