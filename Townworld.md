@@ -15,7 +15,7 @@ The player deletes his town. The command can only executed in a active townworld
 This command adds a player as deputy to the town. The deputy has all permissions in the town like the owner except the permission to add other deputiesand to delete the town.
 - **`/town  removeDeputy <townname> <playername>`**
 Removes a player from the deputy list.
-- **`/town rename <old name> <new name>`** **!!!BROKEN!!!**
+- **`/town rename <old name> <new name>`**
 Can only be executed by the town owner.
 ### town mayor and deputies
 - **`/town expand <townname>`**
