@@ -1,5 +1,12 @@
 ***
 
+## Version 1.2.5e
+### Bug fixes
+* fixed a bug, where renaming a town corrupts the save file
+* fixed a bug, where leaving a job corrupts the save file
+
+***
+
 ## Version 1.2.5d
 ### Bug fixes
 * fixed a bug, where the reset of a rentshops throws a exception
@@ -86,5 +93,7 @@ Plot: coOwner -> resident
 * round money to two decimals on /money command
 * fixed spawner bug: all spawners are pig spawners
 * fixed rentshop loading bug
+
+***
 
 ***
