@@ -18,6 +18,9 @@
 * **`ultimate_economy.adminshop`** all adminshop commands
 * **`ultimate_economy.jobcenter`** all jobcenter commands
 * **`ultimate_economy.adminpay`** /giveMoney command
-* **`ultimate_economy.wilderness`** Allows players to interact with the wildeness in a townworld
 * **`ultimate_economy.config`** config commands /maxHomes /maxJobs etc.
 * **`ultimate_economy.rentshop.admin`** all admin commands for /rentshop
+
+### Default false:
+* **`ultimate_economy.towninteract`** allows a player to interact with every town
+* **`ultimate_economy.wilderness`** Allows players to interact with the wildeness in a townworld
