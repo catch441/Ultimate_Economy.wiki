@@ -3,7 +3,7 @@
 ## Welcome to the Ultimate_Economy wiki!
 * **Developer:** catch441
 * **Supported Minecraft versions:**
-1.14 - 1.15
+1.14 - 1.15.2
 * **Below plugin version 1.2.2:**
 1.13
 * **Discord:** https://discord.gg/vxfJccV
