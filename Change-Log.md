@@ -1,5 +1,15 @@
 ***
 
+## Version 1.2.5f
+### New language
+* italian language pack
+### Bug fixes
+* fixed a bug, where players are unable to fin a rented shop with /rentshop editShop
+* fixed a bug, where selling items to a playershop with shift right click adds the wrong amount to the stock
+* fixed a bug, where /rentshop cannot find any rented shop
+
+***
+
 ## Version 1.2.5e
 ### Bug fixes
 * fixed a bug, where renaming a town corrupts the save file
