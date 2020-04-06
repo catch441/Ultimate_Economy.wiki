@@ -25,4 +25,5 @@ Available languages:
 >  zh CN <p>
 >  ru RU <p>
 >  es ES <p>
->  lt LT
+>  lt LT <p>
+>  it IT 
