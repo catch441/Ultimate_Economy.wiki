@@ -6,6 +6,7 @@
 * [ShopEditor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI)
 ### Jobsystem
 * [Jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
+* [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job)
 ### Townsystem
 * [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 ### [Moneysystem](https://github.com/catch441/Ultimate_Economy/wiki/Moneysystem)
