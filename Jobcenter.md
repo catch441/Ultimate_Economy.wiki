@@ -14,9 +14,9 @@
 >* size: multiple of 9, max is 54
 >### **`/jobcenter delete <name>`**
 > e.x. /jobcenter delete myCenter
->### * **`/jobcenter move <name>`**
+>### **`/jobcenter move <name>`**
 > e.x. /jobcenter move myCenter
->### *`/jobcenter addJob <jobcentername> <jobname> <material> <slot>`**
+>### **`/jobcenter addJob <jobcentername> <jobname> <material> <slot>`**
 > e.x. /jobcenter addJob myvencter myJob stone 1
 > * jobname: The name of a job. You have to create a job first
 > * material: A valid material. Use tabcomplete to get a list of valid values.
