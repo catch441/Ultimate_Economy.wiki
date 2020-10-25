@@ -3,9 +3,7 @@
 ## Welcome to the Ultimate_Economy wiki!
 * **Developer:** catch441
 * **Supported Minecraft versions:**
-1.14 - 1.16.x
-* **Below plugin version 1.2.2:**
-1.13
+1.16.x
 * **Discord:** https://discord.gg/vxfJccV
 * **Vault:**
 This plugin has vault support. It hooks into vault as economy plugin. If there are any problems with other plugins just tell it me. Vault is optionaly.
@@ -17,9 +15,10 @@ https://github.com/catch441/Ultimate_Economy/projects/1
 - [Adminshops](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop)
 - [Playershops](https://github.com/catch441/Ultimate_Economy/wiki/Playershop)
 - [Rentable Playershops](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop)
-- [Moneysystem](https://github.com/catch441/Ultimate_Economy/wiki/Moneysystem)
+- [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
 - [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
-- [Jobsystem](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)  with custom jobs
+- [Jobcenters](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
+- [Jobs](https://github.com/catch441/Ultimate_Economy/wiki/Job)
 - [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 - buyable spawners in Shopvillager shops
 ### Language-Files:
