@@ -1,5 +1,37 @@
 ***
 
+## Version 1.2.6
+### New language
+* polish language pack
+### New features
+* added breeder job <p>
+`/jobcenter job addBreedable <job> <entity> <price>` <p>
+`/jobcenter job removeBreedable <job> <entity>`
+* added quickshop without restrictrions to jobs as config <p>
+`/ue-config allowQuickshop <true/false>`
+* added startamount as config <p>
+`/ue-config startAmount <amount>`
+### Changes
+* added /removemoney <player> <amount> instead of /givemoney with a negative amount
+* removed <p>
+`adminshop <addPotion>` <p>
+`adminshop <addEnchantedItem>` <p>
+`adminshop <removeItem>` <p>
+`adminshop <removeSpawner>` <p>
+use 
+`adminshop <editShop>`
+instead
+* added TabComplete to the material list of /jobcenter addJob
+* removed support for plugin version 1.1.9 and below. If you use such a version, then first update to 1.2.5f and then to a 1.2.6.
+* renamed `/jobcenter job delFisher` to `/jobcenter job removeFisher`
+### Bug fixes
+* renaming a town no longer corrupts the savefile
+* fixed inconsistent translations
+* added JUnit tests to the plugin (~1700 test cases) to reduce returning bugs
+* and many bugfixes more, at some point I stopped counting
+
+***
+
 ## Version 1.2.5f
 ### New language
 * italian language pack
