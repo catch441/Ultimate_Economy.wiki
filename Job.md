@@ -18,7 +18,7 @@
 > * price. Price for kill this mob.
 >### **`/jobcenter job removeMob <jobname> <entity>`**
 > e.x. /jobcenter job removeMob myjob cow
->### **`/jobcenter job addFisher <jobname> <fish/treasure/junk> <price>`** Adds fishing to a job.
+>### **`/jobcenter job addFisher <jobname> <fish/treasure/junk> <price>`**
 > e.x. /jobcenter job addFisher myjob junk1.5
 > * price. Price for fishing a specific item type.
 >### **`/jobcenter job removeFisher <jobname> <fish/treasure/junk>`**
