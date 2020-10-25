@@ -9,6 +9,7 @@
 * [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job)
 ### Townsystem
 * [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
+* [Town](https://github.com/catch441/Ultimate_Economy/wiki/Town)
 ### [Moneysystem](https://github.com/catch441/Ultimate_Economy/wiki/Moneysystem)
 ### Else
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
