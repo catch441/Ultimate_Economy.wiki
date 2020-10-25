@@ -12,7 +12,7 @@
 * [Town](https://github.com/catch441/Ultimate_Economy/wiki/Town)
 ### Player
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
-### [Moneysystem](https://github.com/catch441/Ultimate_Economy/wiki/Moneysystem)
+* [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
 ### Else
 * [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 * [FAQ](https://github.com/catch441/Ultimate_Economy/wiki/FAQ)
