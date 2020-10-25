@@ -17,7 +17,7 @@
 ### Default op permissions:
 * **`ultimate_economy.adminshop`** all adminshop commands
 * **`ultimate_economy.jobcenter`** all jobcenter commands
-* **`ultimate_economy.adminpay`** /giveMoney command
+* **`ultimate_economy.adminpay`** /givemoney, /removemoney commands
 * **`ultimate_economy.config`** config commands /maxHomes /maxJobs etc.
 * **`ultimate_economy.rentshop.admin`** all admin commands for /rentshop
 
