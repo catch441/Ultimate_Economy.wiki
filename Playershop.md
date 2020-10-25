@@ -16,7 +16,7 @@ A playershop can be created from every player everywhere. In a Ultimate_Economy 
 > ### **/playershop move <shopname>**
 > e.x. /playershop move myshop
 > ### **/playershop rename <oldname> <newname>**
-> e.x. /playershop move myshop myshopNew
+> e.x. /playershop rename myshop myshopNew
 >* newname: invalid char is _
 > ### **/playershop resize <shopname> <newsize>**
 > e.x. /playershop resize myshop 9
