@@ -1,34 +1,49 @@
 ![](https://drive.google.com/uc?export=view&id=1aDjKrPpoz-jGhpZSqbSHwBAtqjuJcy1B)
-### Player Commands
-* **`/shopList`** This command lists all available adminshops.
-* **`/shop <shopname>`** You can only open a shop if the shop has the same name then a job and you joined this job. 
+## Player Commands
 
-e.x. Shopname: Miner | Jobname: Miner
+> ### **`/shopList`**
+>Returns a list of all adminshops on the server.
+***
+> ### **`/shop <shopname>`**
+> e.x. /shop miner <p>
+> * (default) allowQuickshop config false: a player have to join a job with the same name as a shop, then he can use the quickshop <p>
+> e.x. Shopname: Miner | Jobname: Miner
+> * allowQuickshop config true: available without restructions for every player
+
 
 ***
 
-### Admin Commands
-Make sure that the name does not contain a "_".
+## Admin Commands
 
-*  **`/adminshop create <shopname> <size (9,18,27...)>`** The size have to be a multible of 9.
-*  **`/adminshop delete <shopname>`** Deletes a shop.
-* **`/adminshop move <shopname>`** Moves a shop to the player position.
-* **`/adminshop rename <oldname> <newname>`** Renames a shop.
-* **`/adminshop resize <shopname> <newsize>`** Change the size of a shop. The size has to be a multible of 9!
-* **`/adminshop changeProfession <shopname> <profession>`** Changes the profession of a shopvillager.
-### Shop editor
-A gui with which you can add the items without commands. You only have to use the addSpawner command for spawners.
-* **`/adminshop editShop <shopname>`** Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI).
-### Editor commands
-Or you can use this commands to edit the shop
-* **`/adminshop addItem <shopname> <material> <slot> <amount> <sellPrice> <buyPrice>`** Adds a item to the shop. If you only want to set your item for offer, set buyPrice = 0 and vice versa.
-* **`/adminshop removeItem <shopname> <slot>`** Removes a item from the shop.
-* **`/adminshop addSpawner <shopname> <entity type> <slot> <buyPrice>`** Adds a spawner to the shop.
-* **`/adminshop removeSpawner <shopname> <slot>`** Removes a spawner from the shop.
-* **`/adminshop editItem <shopname> <slot> <amount> <sellPrice> <buyPrice>`** Edits a shop item. If you didn't want to change one of these values set value = none
-* **`/adminshop addEnchantedItem <shopname> <material> <slot> <amount> <sellPrice> <buyPrice> [<enchantment> <lvl>]`**
-You can use every material and every enchantment, but the plugin enchants only enchantable materials with all possible enchantments. You can use all available vanilla enchantments. If the enchantment includes a space like "aqua_affinity" write aqua_affinity.
-* **`/adminshop addPotion <shopname> <potionType> <potionEffect> <extended/upgraded/none> <slot> <amount> <sellprice> <buyprice>`**
-Extended means short or long duration.
-Upgraded means potion effect lvl like regeneration/regeneration II.
-Just write extended, upgraded or none in this parameter. If the effect includes a space like "fireresistance" write fire_resistance.
+> ### **`/adminshop create <shopname> <size>`**
+>e.x. /adminshop create myshop 18
+>* size: multiple of 9, max is 54
+>* shopname: invalid char is _
+***
+> ###  **`/adminshop delete <shopname>`**
+> e.x. /adminshop delete myshop
+***
+> ### **`/adminshop move <shopname>`**
+> e.x. /adminshop move myshop
+***
+> ### **`/adminshop rename <oldname> <newname>`**
+> e.x. /adminshop move myshop myshopNew
+>* newname: invalid char is _
+***
+> ### **`/adminshop resize <shopname> <newsize>`** 
+> e.x. /adminshop resize myshop 9
+>* size: multiple of 9, max is 54
+***
+> ### **`/adminshop changeProfession <shopname> <profession>`**
+> e.x. /adminshop changeProfession myshop farmer
+>* profession: valid villager profession, use tabcomplete to see all valid values
+***
+> ### **`/adminshop editShop <shopname>`** 
+>e.x. /adminshop editShop myshop <p>
+>Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI). <p>
+>To add spawners, use the addSpawner command.
+***
+> ### **`/adminshop addSpawner <shopname> <entityType> <slot> <buyPrice>`**
+> e.x. /adminshop addSpawner myshop cow 1 100
+>* entityType: valid entity type, use tabcomplete to see all valid values
+>* buyPrice: > 0
