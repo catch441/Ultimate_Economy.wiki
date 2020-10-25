@@ -9,26 +9,33 @@
 > e.x. /town removeDeputy mytown catch441
 >### **`/town rename <old name> <new name>`**
 > e.x. /town rename mytown newtown
+***
 ## Town mayor and deputiy commands
 >### **`/town expand <townname>`**
-The player expands his town with a new plot. A plot is a chunk. The command can only executed in a active townworld and on a chunk that is connected to your town.
-The price for the expanding gets payed from the town bank.
+> e.x. /town expand mytown <p>
+> The command can only executed in a active townworld and on a chunk that is connected to your town. This chunk will be added to your town. The price for the expanding will be payed from the town bank.
 >### **`/town setTownSpawn <townname>`**
-The player sets the townspawn a town. Have to be executed in a townworld inside a town.
+> e.x. /town setTownSpawn mytown <p>
+> Have to be executed in a townworld inside a town.
 >### **`/town bank <townname>`**
-Returns the bank account amount of a town. Only the town owner can see this amount.
+> e.x. /town bank mytown
 >### **`/town moveTownManager`**
-Moves the townmanager villager to the location you are standing on. Can only be executed inside a town by the townowner.
+> e.x. /town moveTownManager
+> Can only be executed inside a town.
 >### **`/town withdraw <townname> <amount>`**
-Withdraws money from a town back to you.
-### Joined player commands
+> e.x. /town withdraw mytown 100 <p>
+> Withdraws money from a town back to you.
+***
+## Joined player commands
 >### **`/town plot setForSale <price>`**
-Can be executed by a owner of the plot you are standing on. This commands sets the chunk/plot you are standing on for sale. The command spawns a sale villager on your position where other players can buy this plot from you.
+> e.x. /town plot setForSale 10 <p>
+> Can be executed by the owner of the plot you are standing on. This command sets the chunk/plot you are standing on for sale. The command spawns a sale villager on your position where other players can buy this plot from you.
+***
 ## Player commands
 >### **`/town create <townname>`**
-Creates a new town. The command can only executed in a active townworld.
-At the location you are standing on the townmanager villager will spawn. In the townmanager villager players can join and leave the town.
->### **`/town tp <townname>`** 
-Teleports you to the townspawn of the specific town.
+> e.x. /town create mytown <p>
+> The command can only executed in a active townworld and on a free chunk.
+>### **`/town tp <townname>`**
+> e.x. /town tp mytown
 >### **`/town pay <townname> <amount>`**
-You can pay money from your account to the account of a town.
+> e.x. /town pay mytown 10
