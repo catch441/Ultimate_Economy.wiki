@@ -1,5 +1,5 @@
 ![](https://drive.google.com/uc?export=view&id=1OGA415FSmz3lLX86v9JGWJLRzS3Ttsux)
-## TownWorld:
+## Admin Commands:
 >### **`/townworld enable <worldname>`**
 > e.x. /townworld enable world <p>
 >### **`/townworld disable <worldname>`**
