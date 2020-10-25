@@ -1,20 +1,25 @@
-### Jobs
-* **`/jobcenter job create <jobname>`** Creates a new job.
-* **`/jobcenter job delete <jobname>`** Deletes a job and kicks all player out of the job, who joined this job.
-* **`/jobcenter job addItem <jobname> <material> <price>`**
-Adds a block(or a plant like potatoes, don't confuse with the item potato) to a job. When you break this block, you earn money (price parameter).
-
-Working plants:
-> potatoes <p>
-> carrots <p>
-> wheat <p>
-> nether_wart_block <p>
-> beetroots <p>
-> cocoa <p>
-> (for sugar cane use sugar_cane)
-
-* **`/jobcenter job removeItem <jobname> <material>`** Removes a block or a plant from a job.
-* **`/jobcenter job addMob <jobname> <entity> <killprice>`** You earn money by killing these mobs.
-* **`/jobcenter job removeMob <jobname> <entity>`** Removes a mob from a job.
-* **`/jobcenter job addFisher <jobname> <fish/treasure/junk> <price>`** Adds fishing to a job.
-* **`/jobcenter job delFisher <jobname> <fish/treasure/junk>`** Removes fishing from a job.
+![](https://drive.google.com/uc?export=view&id=1wGv-nine8nuuCA-FZIXQwVksOyTON5pr) <p>
+## Admin Commands
+>### **`/jobcenter job create <jobname>`**
+> e.x. /jobcenter job create myjob
+>### **`/jobcenter job delete <jobname>`** 
+> e.x. /jobcenter job delete myjob <p>
+> Kicks all player out of the job, who joined this job.
+>### **`/jobcenter job addItem <jobname> <material> <price>`**
+> e.x. /jobcenter job addItem myjob stone 1.5
+> * material: material: A valid material. Use tabcomplete to get a list of valid values. <p>
+**For plants use:** potatoes, carrots, wheat, nether_wart_block, beetroots, cocoa, sugar_cane
+> * price. Price for breaking this block
+>### **`/jobcenter job removeItem <jobname> <material>`**
+> e.x. /jobcenter job removeItem myjob stone
+>### **`/jobcenter job addMob <jobname> <entityType> <killprice>`**
+> e.x. /jobcenter job addItem myjob cow 1.5
+> * entityType: A valid entityType. Use tabcomplete to get a list of valid values.
+> * price. Price for kill this mob.
+>### **`/jobcenter job removeMob <jobname> <entity>`**
+> e.x. /jobcenter job removeMob myjob cow
+>### **`/jobcenter job addFisher <jobname> <fish/treasure/junk> <price>`** Adds fishing to a job.
+> e.x. /jobcenter job addFisher myjob junk1.5
+> * price. Price for fishing a specific item type.
+>### **`/jobcenter job removeFisher <jobname> <fish/treasure/junk>`**
+> e.x. /jobcenter job removeFisher myjob junk
