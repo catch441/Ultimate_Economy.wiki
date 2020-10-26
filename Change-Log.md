@@ -1,3 +1,7 @@
+## Version 1.2.6b
+### Bugfixes
+* fixed the jobs
+
 ***
 
 ## Version 1.2.6
