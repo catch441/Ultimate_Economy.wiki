@@ -6,7 +6,7 @@
 > e.x. /shop miner
 > * (default) allowQuickshop config false: a player have to join a job with the same name as a shop, then he can use the quickshop <p>
 > e.x. Shopname: Miner | Jobname: Miner
-> * allowQuickshop config true: available without restructions for every player
+> * allowQuickshop config true: available without restrictions for every player
 ***
 ## Admin Commands
 > ### **`/adminshop create <shopname> <size>`**
