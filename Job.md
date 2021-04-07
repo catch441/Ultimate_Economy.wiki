@@ -9,11 +9,11 @@
 > e.x. /jobcenter job addItem myjob stone 1.5
 > * material: material: A valid material. Use tabcomplete to get a list of valid values. <p>
 **For plants use:** potatoes, carrots, wheat, nether_wart_block, beetroots, cocoa, sugar_cane
-> * price. Price for breaking this block
+> * price. Price for breaking this block (only generated blocks)
 >### **`/jobcenter job removeItem <jobname> <material>`**
 > e.x. /jobcenter job removeItem myjob stone
 >### **`/jobcenter job addMob <jobname> <entityType> <killprice>`**
-> e.x. /jobcenter job addItem myjob cow 1.5
+> e.x. /jobcenter job addMob myjob cow 1.5
 > * entityType: A valid entityType. Use tabcomplete to get a list of valid values.
 > * price. Price for kill this mob.
 >### **`/jobcenter job removeMob <jobname> <entity>`**
