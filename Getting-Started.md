@@ -1,6 +1,6 @@
 # Getting Started with Ultimate Economy (Basic):
 
-This guide is intended to help OPs and Admins determining the correct order of steps and options for their servers, and answer questions like "where do I start" and "which kind of shop should I use."  For more details on each command group, see the related section(s) of the wiki.  
+This guide is intended to help OPs and Admins determining the correct order of steps and options for their servers, and answer questions like "where do I start" and "which kind of shop should I use."  For more details on each command group, see the related section(s) of the Wiki.  
 Note: When entering commands from this page, do not type the () around the variable placeholders.  IE: /town create (townname) would be entered as /town create mytown.
 
 1. Enable the townworld for the desired world or worlds.  This should be done before creating a town, etc.
@@ -8,7 +8,7 @@ Note: When entering commands from this page, do not type the () around the varia
    /townworld enable (true / false)
 
 
-2. Create and name a town. More towns can be added at any time, and you can expand towns to adjacent areas using the expand command below.  See the Towns section of the wiki for more commands and details.
+2. Create and name a town. More towns can be added at any time, and you can expand towns to adjacent areas using the expand command below.  See the Towns section of the Wiki for more commands and details.
 
    /town create (townname)
 
@@ -16,12 +16,12 @@ Note: When entering commands from this page, do not type the () around the varia
 
 
 3. Add your Job Center (if desired) using the command below.  This needs to exist before you can add jobs to it.  (Size) must be a multiple of 9 up to a maximum of 54, and represents the number of job slots in the Job Center. 
-See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter) section of the wiki for more commands and details.
+See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter) section of the Wiki for more commands and details.
 
    /jobcenter create (name) (size)
 
 
-4. Create your jobs if you're using the Job Center commands below. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the "add" commands below.   See the [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job) section of the wiki for more details.
+4. Create your jobs if you're using the Job Center commands below. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the "add" commands below.   See the [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job) section of the Wiki for more details.
 
    /jobcenter job create (jobname)                           (For making the Job exist)
 
@@ -66,4 +66,4 @@ Commands are similar for each type of shop.  The commands below work for all sho
 
    - /(shoptype) delete (shopname)
 
-Check the [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions) section of the wiki to ensure you have applied permissions as necessary.
+Check the [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions) section of the Wiki to ensure you have applied permissions as necessary.
