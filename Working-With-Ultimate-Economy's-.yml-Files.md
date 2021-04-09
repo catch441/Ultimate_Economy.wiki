@@ -21,7 +21,7 @@ Any error in the .yml file will cause this.  When the plug-in finds a problem, i
 1. If you've manually setup items in the .yml file, double check all of your item names, slot numbers, and formatting.  Any error can easily cause this.  Worst case scenario, you may have to delete the shop with the problem and re-create it.  If you've backed up the shop prior to editing, see "Slack's Method" in the next section.
 2. If you've migrated from one server to another, your Rent Until time could likely be out of range of the maximum rental time in relation to the current real time.  Fixing this may involve changing the maximum rental time as well.  _Note: UE Time is based on real world time, given in ms._
 
-### "I Don't Want to Setup Items and Prices Every Time" or "I Want Pre-Set Prices for Shops" (Rent Shops / Player Shops, Backup for Admin Shops) 
+### "I Don't Want to Setup Items and Prices Every Time" / "I Want Pre-Set Prices for Shops" / "I Need to Restore a Backup" (All Shop Types) 
 ### (Slack's Method)
 The best way around the repeated setup, and also the best way to achieve _preset prices_ is to follow the steps below. 
 1. Setup your shops normally with the GUI. (Just once).
