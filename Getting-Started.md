@@ -32,7 +32,7 @@ See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
    /jobcenter job addFisher (jobname) (fish/treasure/junk) (price)      (For things caught with a fishing rod)
 
 
-5. Add the job to a Job Center.  The (material) will be the display icon for the job, and the (slot) will correspond to which slot in the Job Center it occupies.  Once setup, players can join the job by right-clicking on the Job Center NPC and clicking on the desired job.
+5. Add the job to a Job Center.  The (material) will set the display icon for the job, and the (slot) will correspond to which slot in the Job Center it occupies.  Once setup, players can join the job by right-clicking on the Job Center NPC and clicking on the desired job.
 
    /jobcenter addJob (jobcentername) (jobname) (material) (slot)
 
