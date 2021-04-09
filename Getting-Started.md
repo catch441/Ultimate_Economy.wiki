@@ -5,36 +5,36 @@ Note: When entering commands from this page, do not type the () around the varia
 
 1. Enable the townworld for the desired world or worlds.  This should be done before creating a town, etc.
 
-/townworld enable
+   /townworld enable
 
 
 2. Create and name a town. More towns can be added at any time, and you can expand towns to adjacent areas using the expand command below.  See the Towns section of the wiki for more commands and details.
 
-/town create (townname)
+   /town create (townname)
 
-/town expand (townname)
+   /town expand (townname)
 
 
 3. Add your Job Center (if desired) using the command below.  This needs to exist before you can add jobs to it.  (Size) must be a multiple of 9 up to a maximum of 54, and represents the number of job slots in the Job Center. 
 See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter) section of the wiki for more commands and details.
 
-/jobcenter create (name) (size)
+   /jobcenter create (name) (size)
 
 
 4. Create your jobs if you're using the Job Center portion of the plug-in. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the commands below for each item.  See the [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job) section of the wiki for more details.
 
-/jobcenter job create (jobname)
+   /jobcenter job create (jobname)
 
-/jobcenter job addItem (jobname) (material) (price)       (For items and materials)
+   /jobcenter job addItem (jobname) (material) (price)       (For items and materials)
 
-/jobcenter job addMob (jobname) (entity) (killprice)      (For mobs and living entities)
+   /jobcenter job addMob (jobname) (entity) (killprice)      (For mobs and living entities)
 
-/jobcenter job addFisher (jobname) (fish/treasure/junk) (price)      (For things caught with a fishing rod)
+   /jobcenter job addFisher (jobname) (fish/treasure/junk) (price)      (For things caught with a fishing rod)
 
 
 5. Add the job to a Job Center.  The (material) will be the display icon for the job, and the (slot) will correspond to which slot in the Job Center it occupies.  Once setup, players can join the job by right-clicking on the Job Center NPC and clicking on the desired job.
 
-/jobcenter addJob (jobcentername) (jobname) (material) (slot)
+   /jobcenter addJob (jobcentername) (jobname) (material) (slot)
 
 
 6. At this point you should have a functioning Town World, one or more Towns, and a Job Center in at least one of Town (complete with Jobs).  You can start outfitting the Town(s) with Shops.  There are 3 types of Shops: AdminShop, RentShop, and PlayerShop.
@@ -49,12 +49,12 @@ See the [ShopEditor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-
 
 Commands are similar for each type of shop.  The commands below work for all shop types using the correct prefix (/adminshop, /rentshop, /playershop).
 
-- /(shoptype) create (size) (rental fee)         NOTE: Size must be a multiple of 9, and a maximum of 54.
-- /(shoptype) rename (shop name) (new shop name)
-- /(shoptype) editshop (shop name)               (editShop GUI)
-- /(shoptype) move (shopname)
-- /(shoptype) changeProfession (profession)      NOTE: Sets the skin of the shop NPC.  Options are: nitwit, fletcher, mason, butcher, leatherworker, farmer, fisherman, librarian, cartographer, cleric.
-- /(shoptype) resize (shopname) (new size)
-- /(shoptype) delete (shopname)
+   - /(shoptype) create (size) (rental fee)         NOTE: Size must be a multiple of 9, and a maximum of 54.
+   - /(shoptype) rename (shop name) (new shop name)
+   - /(shoptype) editshop (shop name)               (editShop GUI)
+   - /(shoptype) move (shopname)
+   - /(shoptype) changeProfession (profession)      NOTE: Sets the skin of the shop NPC.  Options are: nitwit, fletcher, mason, butcher, leatherworker, farmer, fisherman, librarian, cartographer, cleric.
+   - /(shoptype) resize (shopname) (new size)
+   - /(shoptype) delete (shopname)
 
 Check the permissions section of the wiki to ensure you have applied permissions as necessary.
