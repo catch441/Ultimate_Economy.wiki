@@ -38,3 +38,5 @@ Commands are similar for each type of shop.  The commands below work for all sho
 - /(shoptype) changeProfession (profession)      NOTE: Sets the skin of the shop NPC.  Options are: nitwit, fletcher, mason, butcher, leatherworker, farmer, fisherman, librarian, cartographer, cleric.
 - /(shoptype) resize (shopname) (new size)
 - /(shoptype) delete (shopname)
+
+Check the permissions section of the wiki to ensure you have applied permissions as necessary.
