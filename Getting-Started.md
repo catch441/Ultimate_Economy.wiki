@@ -41,7 +41,7 @@ See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 
 - AdminShops require no stock or money to operate.  They always have the listed items in stock, and never need money.  They're owned by nobody, and are just there to provide a neutral place to buy and / or sell goods.  Only Admins and players with the correct AdminShop privileges can use the editShop GUI to setup items and prices.
 
-- RentShops are rented by players for a fee MineCraft day.  Players can use the editShop GUI to setup items and prices.  Note that the "buy price" is the price _Players_ will pay to buy the item.  Money earned by the shop will go to the owner of the shop.  
+- RentShops are rented by players for a fee per MineCraft day.  Players can use the editShop GUI to setup items and prices.  Note that the "buy price" is the price _Players_ will pay to buy the item.  Money earned by the shop will go to the owner of the shop.  
 
 - PlayerShops are created and owned by players for the purposes of buying and selling goods.  They charge no rent, and do not expire.
 
