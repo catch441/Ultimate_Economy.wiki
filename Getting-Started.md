@@ -51,13 +51,19 @@ Commands are similar for each type of shop.  The commands below work for all sho
 
    - /(shoptype) create (size) (rental fee)          
       NOTE: Size must be a multiple of 9, and a maximum of 54.
+
    - /(shoptype) rename (shop name) (new shop name)
+
    - /(shoptype) editshop (shop name)               
       (editShop GUI)
+
    - /(shoptype) move (shopname)
+
    - /(shoptype) changeProfession (profession)       
       NOTE: Sets the skin of the shop NPC.  Options are: nitwit, fletcher, mason, butcher, leatherworker, farmer, fisherman, librarian, cartographer, cleric.
+
    - /(shoptype) resize (shopname) (new size)
+
    - /(shoptype) delete (shopname)
 
 Check the [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions) section of the wiki to ensure you have applied permissions as necessary.
