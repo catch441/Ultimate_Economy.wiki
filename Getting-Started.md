@@ -57,4 +57,4 @@ Commands are similar for each type of shop.  The commands below work for all sho
    - /(shoptype) resize (shopname) (new size)
    - /(shoptype) delete (shopname)
 
-Check the permissions section of the wiki to ensure you have applied permissions as necessary.
+Check the [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions) section of the wiki to ensure you have applied permissions as necessary.
