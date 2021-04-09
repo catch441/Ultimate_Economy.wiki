@@ -39,7 +39,7 @@ See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 
 6. At this point you should have a functioning Town World, one or more Towns, and a Job Center in at least one of Town (complete with Jobs).  You can start outfitting the Town(s) with Shops.  There are 3 types of Shops: AdminShop, RentShop, and PlayerShop.
 
-- AdminShops require no stock or money to operate.  They always have the listed items in stock, and never need money.  They're owned by nobody, and just there to provide a neutral place to buy and / or sell goods.  Only Admins and players with the AdminShop privileges can use the editShop GUI to setup items and prices.
+- AdminShops require no stock or money to operate.  They always have the listed items in stock, and never need money.  They're owned by nobody, and are just there to provide a neutral place to buy and / or sell goods.  Only Admins and players with the correct AdminShop privileges can use the editShop GUI to setup items and prices.
 
 - RentShops are rented by players for a fee MineCraft day.  Players can use the editShop GUI to setup items and prices.  Note that the "buy price" is the price _Players_ will pay to buy the item.  Money earned by the shop will go to the owner of the shop.  
 
