@@ -5,7 +5,7 @@ Note: When entering commands from this page, do not type the () around the varia
 
 1. Enable the townworld for the desired world or worlds.  This should be done before creating a town, etc.
 
-   /townworld enable true / false
+   /townworld enable (true / false)
 
 
 2. Create and name a town. More towns can be added at any time, and you can expand towns to adjacent areas using the expand command below.  See the Towns section of the wiki for more commands and details.
