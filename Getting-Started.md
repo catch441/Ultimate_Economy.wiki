@@ -21,7 +21,7 @@ See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
    /jobcenter create (name) (size)
 
 
-4. Create your jobs if you're using the Job Center portion of the plug-in. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the commands below for each item.  See the [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job) section of the wiki for more details.
+4. Create your jobs if you're using the Job Center commands below. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the commands below for each item.  See the [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job) section of the wiki for more details.
 
    /jobcenter job create (jobname)
 
