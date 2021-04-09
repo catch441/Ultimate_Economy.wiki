@@ -30,6 +30,8 @@ Note: When entering commands from this page, do not type the () around the varia
 
 - PlayerShops are created and owned by players for the purposes of buying and selling goods.  They charge no rent, and do not expire.
 
+See the [ShopEditor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI) seciton of the Wiki for details on working with the GUI.
+
 Commands are similar for each type of shop.  The commands below work for all shop types using the correct prefix (/adminshop, /rentshop, /playershop).
 - /(shoptype) create (size) (rental fee)         NOTE: Size must be a multiple of 9, and a maximum of 54.
 - /(shoptype) rename (shop name) (new shop name)
