@@ -10,10 +10,11 @@ Note: When entering commands from this page, do not type the () around the varia
 /town create (townname)
 /town expand (townname)
 
-3. Add your Job Center (if desired) using the command below.  This needs to exist before you can add jobs to it.  (Size) must be a multiple of 9 up to a maximum of 54, and represents the number of job slots in the Job Center. See the JobCenter section of the wiki for more commands and details.
+3. Add your Job Center (if desired) using the command below.  This needs to exist before you can add jobs to it.  (Size) must be a multiple of 9 up to a maximum of 54, and represents the number of job slots in the Job Center. 
+See the [JobCenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter) section of the wiki for more commands and details.
 /jobcenter create (name) (size)
 
-4. Create your jobs if you're using the Job Center portion of the plug-in. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the commands below for each item.  See the Jobs section of the wiki for more details.
+4. Create your jobs if you're using the Job Center portion of the plug-in. Each job can have a number of items attached as payout items.  When players with that job harvest / mine / hunt these items, they will receive the price listed for the item.  To set these up, use the commands below for each item.  See the [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job) section of the wiki for more details.
 /jobcenter job create (jobname)
 /jobcenter job addItem (jobname) (material) (price)       (For items and materials)
 /jobcenter job addMob (jobname) (entity) (killprice)      (For mobs and living entities)
