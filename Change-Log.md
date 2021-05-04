@@ -1,3 +1,18 @@
+## Version 1.2.7
+### changes
+* rentshops now using the ingame time
+* playershop stock view is now merged with the shop view
+* allow the same item in a shop
+* removed support for UE 1.2.4 and older
+### Bugfixes
+* money scoreboard no longer overrides other scoreboards
+* fixed several language issues
+* fixed custom items
+* fixed adminshop create tabcomplete
+* fixed an updater error, if spigot does not answer the plugin request
+
+***
+
 ## Version 1.2.6b
 ### Bugfixes
 * fixed the jobs
