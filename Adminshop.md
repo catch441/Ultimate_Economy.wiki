@@ -1,36 +1,79 @@
 ![](https://drive.google.com/uc?export=view&id=1aDjKrPpoz-jGhpZSqbSHwBAtqjuJcy1B)
+## What is a adminshop?
+An admin shop can be used to sell and buy unlimited items. It is created by players with OP rights. When creating a new shop, a villager is always spawned to represent the shop. The shop gui opens with a click on the villager. The villager can only be killed in creative mode. If the villager disappears for any reason, a server restart is recommended. When restarting, a new villager will spawn. The /reload command should not be used.
+***
 ## Player Commands
+**By default player commands can be performed by every player.**
+* [shopList](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#shoplist)
 > ### **`/shopList`**
->Returns a list of all adminshops on the server.
-> ### **`/shop <shopname>`**
-> e.x. /shop miner
-> * (default) allowQuickshop config false: a player have to join a job with the same name as a shop, then he can use the quickshop <p>
-> e.x. Shopname: Miner | Jobname: Miner
-> * allowQuickshop config true: available without restrictions for every player
+> #### info:
+>* Returns a list of all adminshops on the server
 ***
 ## Admin Commands
+**By default admin commands can only be performed by a player with op permissions.**
+* [create](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-create-shopname-size)
+* [delete](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-delete-shopname)
+* [move](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-move-shopname)
+* [rename](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-rename-oldname-newname)
+* [resize](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-rename-shopname-newsize)
+* [changeProfession](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-changeProfession-shopname-profession)
+* [editShop](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-editShop-shopname)
+* [addSpawner](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-addSpawner-shopname-entityType-slot-buyPrice)
+
 > ### **`/adminshop create <shopname> <size>`**
-> e.x. /adminshop create myshop 18
->* size: multiple of 9, max is 54
->* shopname: invalid char is _
+> #### example:
+> /adminshop create myshop 18
+> #### parameters:
+>* shopname: string, a free shopname, invalid char is _
+>* size: integer, multiple of 9, max is 54
+
 > ###  **`/adminshop delete <shopname>`**
-> e.x. /adminshop delete myshop
+> #### example:
+> /adminshop delete myshop
+> #### parameters:
+>* shopname: string, the name of an existing adminshop
+
 > ### **`/adminshop move <shopname>`**
-> e.x. /adminshop move myshop
+> #### example:
+> /adminshop move myshop
+> #### parameters:
+>* shopname: string, the name of an existing adminshop
+
 > ### **`/adminshop rename <oldname> <newname>`**
-> e.x. /adminshop move myshop myshopNew
->* newname: invalid char is _
+> #### example:
+> /adminshop move myshop myshopNew
+> #### parameters:
+>* oldname: the name of an existing adminshop
+>* newname: string, invalid char is _
+
 > ### **`/adminshop resize <shopname> <newsize>`** 
-> e.x. /adminshop resize myshop 9
->* size: multiple of 9, max is 54
+> #### example:
+> /adminshop resize myshop 9
+> #### parameters:
+>* shopname: string, the name of an existing adminshop
+>* newsize: integer, multiple of 9, max is 54
+
 > ### **`/adminshop changeProfession <shopname> <profession>`**
-> e.x. /adminshop changeProfession myshop farmer
->* profession: valid villager profession, use tabcomplete to see all valid values
-> ### **`/adminshop editShop <shopname>`** 
-> e.x. /adminshop editShop myshop <p>
-> Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI). <p>
-> To add spawners, use the addSpawner command.
+> #### example:
+> /adminshop changeProfession myshop farmer
+> #### parameters:
+>* shopname: string, the name of an existing adminshop
+>* profession: string, valid villager profession, use tabcomplete to see all valid values
+
+> ### **`/adminshop editShop <shopname>`**
+> #### info:
+>* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI)
+>* To add spawners, use the addSpawner command
+> #### example:
+> /adminshop editShop myshop
+> #### parameters:
+>* shopname: string, the name of an existing adminshop
+
 > ### **`/adminshop addSpawner <shopname> <entityType> <slot> <buyPrice>`**
-> e.x. /adminshop addSpawner myshop cow 1 100
->* entityType: valid entity type, use tabcomplete to see all valid values
->* buyPrice: > 0
+> #### example:
+> /adminshop addSpawner myshop cow 1 100
+> #### parameters:
+>* shopname: string, the name of an existing adminshop
+>* entityType: string, valid entity type, use tabcomplete to see all valid values
+>* slot: integer, valid values are 1-8 (inventory size 9), 1-17 (inventory size 18), ... 
+>* buyPrice: integer, > 0
