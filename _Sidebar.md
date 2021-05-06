@@ -1,5 +1,5 @@
 ### [Startpage](https://github.com/catch441/Ultimate_Economy/wiki)
-### Shops
+### [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
 * [Adminshop](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop)
 * [Playershop](https://github.com/catch441/Ultimate_Economy/wiki/Playershop)
 * [Rentshop](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop)
