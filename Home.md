@@ -15,13 +15,14 @@ Please use Paper 1.16.5 Build 475 or newer to use rentshops. Many server provide
 ***
 
 ### Features:
-- [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
-- [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
-- [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
-- [Jobcenters](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
-- [Jobs](https://github.com/catch441/Ultimate_Economy/wiki/Job)
-- [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
-- buyable spawners in Shopvillager shops
+* [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
+* [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
+* [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
+* [Jobcenters](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
+* [Jobs](https://github.com/catch441/Ultimate_Economy/wiki/Job)
+* [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
+* [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
+* buyable spawners in Shopvillager shops
 ### Language-Files:
 Translate the messages in the file in your language and I will add it to the plugin.
 http://www.mediafire.com/file/32tacaaqinlydnl/MessagesBundle_en_US.properties
