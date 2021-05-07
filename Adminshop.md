@@ -2,6 +2,19 @@
 ## What is a adminshop?
 An admin shop can be used to sell and buy unlimited items. It is created by players with OP rights. When creating a new shop, a villager is always spawned to represent the shop. The shop gui opens with a click on the villager. The villager can only be killed in creative mode. If the villager disappears for any reason, a server restart is recommended. When restarting, a new villager will spawn. The /reload command should not be used.
 ***
+## Quickshop
+The quickshop is a shortcut command to access a adminshop. By default you have to have a job with the same name as the adminshop and you must have joined the job. 
+**Example:** Shopname: Miner | Jobname: Miner -> /shop Miner
+
+You can disable this restriction with the config [allowQuickshop](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-allowquickshop-truefalse).
+
+> ### **`/shop <shopname>`**
+> #### example:
+> /shop miner
+> #### parameters:
+>* shopname: string, the name of a adminshop
+***
+
 ## Player Commands
 **By default player commands can be performed by every player.**
 * [shopList](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#shoplist)
