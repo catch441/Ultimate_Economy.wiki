@@ -40,12 +40,16 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 >* shopname: string, the name of an existing playershop with the player as owner
 
 > ### **`/playershop move <shopname>`**
+> #### info:
+>* Can only be performed by the shop owner.
 > #### example:
 > /playershop move myshop
 > #### parameters:
 >* shopname: string, the name of an existing playershop with the player as owner
 
 > ### **`/playershop rename <oldname> <newname>`**
+> #### info:
+>* Can only be performed by the shop owner.
 > #### example:
 > /playershop rename myshop myshopNew
 > #### parameters:
@@ -53,6 +57,8 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 >* newname: string, a free shopname, invalid char is _
 
 > ### **`/playershop resize <shopname> <newsize>`**
+> #### info:
+>* Can only be performed by the shop owner.
 > #### example:
 > /playershop resize myshop 9
 > #### parameters:
@@ -60,6 +66,8 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 >* newsize: integer, multiple of 9, max is 54
 
 > ### **`/playershop changeProfession <shopname> <profession>`**
+> #### info:
+>* Can only be performed by the shop owner.
 > #### example:
 > /playershop changeProfession myshop farmer
 > #### parameters:
@@ -68,6 +76,7 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 
 > ### **`/playershop changeOwner <shopname> <new owner>`**
 > #### info:
+>* Can only be performed by the shop owner.
 >* The new owner is not allowed to already own a shop with this shop name.
 > #### example:
 > /playershop changeOwner myshop catch441
