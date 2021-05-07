@@ -3,7 +3,7 @@
 ## Welcome to the Ultimate_Economy wiki!
 * **Developer:** catch441
 * **Supported Minecraft versions:**
-Paper 1.16.5 (Build 475 or newer for working rentshops)
+1.16.5 (Paper Build 475 or newer for working rentshops)
 * **Discord:** https://discord.gg/vxfJccV
 * **Vault:**
 This plugin has vault support. It hooks into vault as economy plugin. If there are any problems with other plugins just tell it me. Vault is optionaly.
