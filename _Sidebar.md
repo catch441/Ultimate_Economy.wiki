@@ -12,8 +12,8 @@
 ### Player
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 * [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
+### [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 ### Else
-* [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 * [Getting Started](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started)
 * [How To](https://github.com/catch441/Ultimate_Economy/wiki/How-To)
 * [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions)
