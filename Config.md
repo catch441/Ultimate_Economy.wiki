@@ -8,43 +8,103 @@
 * Start amount: 0.0
 * allow quickshop: false
 * homes: true (enabled)
+
 ## Admin Commands
->### **`/ue-config maxHomes <number>`** 
-> e.x. /ue-config maxHomes 5
-> * number: >= 0
+* [maxHomes](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxhomes-number)
+* [maxRentedDays](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxRentedDays-number)
+* [maxJobs](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxJobs-number)
+* [maxJoinedTowns](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxJoinedTowns-number)
+* [homes](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-homes-value)
+* [language](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-language-language-country)
+* [maxPlayershops](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxPlayershops-number)
+* [extendedInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-extendedInteraction-value)
+* [wildernessInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-wildernessInteraction-value)
+* [currency](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-currency-singular-plural)
+* [allowQuickshop](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-allowQuickshop-value)
+* [startAmount](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-startAmount-number)
+
+>### **`/ue-config maxHomes <number>`**
+> #### example:
+> /ue-config maxHomes 5
+> #### parameters:
+> * number: integer, >= 0
+
 >### **`/ue-config maxRentedDays <number>`**
-> e.x. /ue-config maxRentedDays 5
-> * number: > 0
+> #### example:
+> /ue-config maxRentedDays 5
+> #### parameters:
+> * number: integer, >= 0
+
 >### **`/ue-config maxJobs <number>`**
-> e.x. /ue-config maxJobs 5
-> * number: >= 0
+> #### example:
+> /ue-config maxJobs 5
+> #### parameters:
+> * number: integer, >= 0
+
 >### **`/ue-config maxJoinedTowns <number>`**
-> e.x. /ue-config maxJoinedTowns 5
-> * number: >= 0
->### **`/ue-config homes <true/false>`**
-> e.x. /ue-config homes true
-> * number: >= 0 <p>
-> Requires a restart.
+> #### example:
+> /ue-config maxJoinedTowns 5
+> #### parameters:
+> * number: integer, >= 0
+
+>### **`/ue-config homes <value>`**
+> #### infos:
+>* Requires a restart. Don't use /restart.
+> #### example:
+> /ue-config homes true
+> #### parameters:
+> * value: boolean, true/false
+
 >### **`/ue-config language <language> <country>`**
-> e.x. /ue-config language en US <p>
-> Requires a restart.
-> * available languages: de DE, en US, cs CZ, fr FR, zh CN, ru RU, es ES, lt LT, it IT, pl PL
+> #### infos:
+>* Requires a restart. Don't use /restart.
+> #### example:
+> /ue-config language en US
+> #### parameters:
+>* language: string, de|en|cs|fr|zh|ru|es|lt|it|pl
+>* country: string, DE|US|CZ|FR|CN|RU|ES|LT|IT|PL
+
 >### **`/ue-config maxPlayershops <number>`**
-> e.x. /ue-config maxPlayershops 5
-> * number: >= 0
->### **`/ue-config extendedInteraction <true/false>`** 
-> e.x. /ue-config extendedInteraction true <p>
-> Enable/Disable extended town interaction. Allows interaction with doors and gates for every player in every town.
+> #### example:
+> /ue-config maxPlayershops 5
+> #### parameters:
+> * number: integer, >= 0
+
+>### **`/ue-config extendedInteraction <value>`**
+> #### infos:
+>* allows interaction with doors and gates for every player in every town
+> #### example:
+> /ue-config extendedInteraction true
+> #### parameters:
+> * value: boolean, true/false
+
 >### **`/ue-config wildernessInteraction <true/false>`**
-> e.x. /ue-config wildernessInteraction true <p>
-> Enable/disable the interaction with the wilderness in a townworld.
+> #### infos:
+>* allows the interaction with the wilderness of all townworlds
+> #### example:
+> /ue-config wildernessInteraction true
+> #### parameters:
+> * value: boolean, true/false
+
 >### **`/ue-config currency <singular> <plural>`**
-> e.x. /ue-config currency Coin Coins
->### **`/ue-config allowQuickshop <true/false>`**
-> e.x. /ue-config allowQuickshop true
-> * true: /shop can be used without restrictions for any adminshop
-> * false: /shop is restricted to players with a job with the same name as a shop
->### **`/ue-config startAmount <value>`**
-> e.x. /ue-config startAmount 100
-> * value: >= 0 <p>
-> Set the amount a player gets with the first login.
+> #### example:
+> /ue-config currency Coin Coins
+> #### parameters:
+>* singular: string, the singular name of the currency
+>* plural: string, the plural name of the currency
+
+>### **`/ue-config allowQuickshop <value>`**
+> #### infos:
+> * for more information see [Quickshop](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#quickshop)
+> #### example:
+> /ue-config allowQuickshop true
+> #### parameters:
+> * value: boolean, true/false
+
+>### **`/ue-config startAmount <number>`**
+> #### infos:
+>* Set the amount a player gets with the first login.
+> #### example:
+> /ue-config startAmount 100
+> #### parameters:
+> * number: double, >= 0
