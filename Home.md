@@ -7,14 +7,9 @@
 * **Discord:** https://discord.gg/vxfJccV
 * **Vault:**
 This plugin has vault support. It hooks into vault as economy plugin. If there are any problems with other plugins just tell it me. Vault is optionaly.
-* **Future:**
-https://github.com/catch441/Ultimate_Economy/projects/1
 
 ### Features:
-- Shopvillager (Villager with chest inventory) with custom items and prices
-- [Adminshops](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop)
-- [Playershops](https://github.com/catch441/Ultimate_Economy/wiki/Playershop)
-- [Rentable Playershops](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop)
+- [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
 - [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
 - [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 - [Jobcenters](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
