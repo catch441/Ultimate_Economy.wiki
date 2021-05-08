@@ -1,6 +1,6 @@
 ![](https://drive.google.com/uc?export=view&id=1ooHz8Muz_Fw93_4ksz3gOOqyyrlosBxA)
 ## What is a jobcenter?
-A jobcenter is represented by a villager. The villager always spawns if a new jovcenter is created. You can add jobs to the jobcenter. Players can then join a job via the jobcenter by clicking on the item in the inventory gui, which represents the job.
+A jobcenter is represented by a villager. The villager always spawns if a new jobcenter is created. You can add jobs to the jobcenter. Players can then join a job via the jobcenter by clicking on the item in the inventory gui, which represents the job.
 
 ## Admin Commands
 **By default admin commands can only be performed by a player with op permissions.**
