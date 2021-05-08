@@ -43,6 +43,25 @@ Detailed informations about jobcenters can be found [here](https://github.com/ca
 Detailed information about townworlds can be found [here](https://github.com/catch441/Ultimate_Economy/wiki/Townworld) and about towns [here](https://github.com/catch441/Ultimate_Economy/wiki/Town).
 **WORK IN PROGRESS** <p>
 
+1. Enable the townworld in one or more of your worlds using the [enable](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-enable-worldname) command. You can use tabcomplete to see all available worlds. <p>
+**Command:** `/townworld enable <worldname>` <p>
+**Example:** `/townworld enable world` <p>
+
+2. Set the town [foundation](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-setfoundationprice-worldname-price) and [exand](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-setexpandprice-worldname-price) prices. You can define how much it cost to create a new town an expand a town. <p>
+**Commands:** 
+* `/townworld setFoundationPrice <worldname> <price>`
+* `/townworld setExpandPrice <worldname> <price>` <p>
+**Examples:**
+* `/townworld setFoundationPrice world 100`
+* `/townworld setExpandPrice world 50`
+
+3. Make sure you are in a townworld in the wilderness. Create a town using the [create](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-create-townname) command. The player who creates the town is the mayor of the town. The town has at beginning the size of one plot (plot = chunk). The own can be expanded using the [expand](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-expand-townname) command. The mayor can define deputies with less permissions. At the player location a town manager villager will spawn. Any player can join or leave the town via the town manager. For more details look into the [towns](https://github.com/catch441/Ultimate_Economy/wiki/Town) section of this wiki.
+**Commands:** 
+* `/town create <town name>` <p>
+* `/town expand <town name>` <p>
+**Examples:**
+* `/town create myTown`
+* `/town expand myTown`
 
 ***
 
