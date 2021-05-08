@@ -8,8 +8,7 @@
 * [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job)
 ### [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 * [Town](https://github.com/catch441/Ultimate_Economy/wiki/Town)
-### Player
-* [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
+### [Bank](https://github.com/catch441/Ultimate_Economy/wiki/Bank)
 ### [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 ### [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 ### [Change Log](https://github.com/catch441/Ultimate_Economy/wiki/Change-Log)
