@@ -8,6 +8,7 @@
 * [Disappearing / not appearing villagers](https://github.com/catch441/Ultimate_Economy/wiki/Troubleshooting#disappearing--not-appearing-villagers)
 * [Multiple plugins using the same commands](https://github.com/catch441/Ultimate_Economy/wiki/Troubleshooting#multiple-plugins-using-the-same-commands)
 * [The bank scoreboard shows a strange balance](https://github.com/catch441/Ultimate_Economy/wiki/Troubleshooting#the-bank-scoreboard-shows-a-strange-balance)
+* [Other custom scoreboards are disappearing](https://github.com/catch441/Ultimate_Economy/wiki/Troubleshooting#other-custom-scoreboards-are-disappearing)
 
 ### Disappearing / not appearing villagers
 This could be a few things...
