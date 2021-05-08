@@ -1,6 +1,6 @@
 ![](https://drive.google.com/uc?export=view&id=1wGv-nine8nuuCA-FZIXQwVksOyTON5pr)
 ### What is a job?
-A job is a way to earn money. A job can be added to a jobcenter. Players can join the job via the jobcenter. You can add a job to multiple jobcenters. By default a player can join 2 jobs. This can be changed with the config [maxJobs](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxJobs-number).  
+A job is a way to earn money. A job can be added to a [jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter). Players can join the job via the jobcenter. You can add a job to multiple jobcenters. By default a player can join 2 jobs. This can be changed with the config [maxJobs](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxJobs-number).  
 There are no default jobs. You have to create your own jobs. I created some job price examples I use on my server [here](https://docs.google.com/spreadsheets/d/1q4eLde5mPDv5m598wXP0sQ2RuQ5k5HpIUlUN8M9dX5k). Feel free to use them. Currently there are four ways to earn money:
 
 > ### breaking blocks
