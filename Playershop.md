@@ -1,6 +1,6 @@
 ![](https://drive.google.com/uc?export=view&id=1RRgL1zUR0hVvMYVWSANIfuzsIUi5aI1n)
 ## What is a playershop?
-A playershop can be used to sell items from a player. Each playershop is owned by the player who created the shop. Outside a townworld a playershop can be created everywhere. Inside a townworld a playershop can only be created inside a town and on a plot, where the player has permissions. By default each player can create 3 playershops. To change the max pßlayershops per player use the config command [maxplayershops](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxplayershops-number).
+A playershop can be used to sell items from a player. Each playershop is owned by the player who created the shop. Outside a townworld a playershop can be created everywhere. Inside a townworld a playershop can only be created inside a town and on a plot, where the player has permissions. By default each player can create 3 playershops. To change the max playershops per player use the config command [maxplayershops](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxplayershops-number).
 
 To fill items into the stock of a playershop (as shop owner) just sell the items to shop. To take items out just buy the item. You don't have to pay for it. If other players sell or buy items, the bank account of the shop owner will be charged.
 
