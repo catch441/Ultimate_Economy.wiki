@@ -10,18 +10,18 @@
 * homes: true (enabled)
 
 ## Admin Commands
-* [maxHomes](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxhomes-number)
-* [maxRentedDays](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxRentedDays-number)
-* [maxJobs](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxJobs-number)
-* [maxJoinedTowns](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxJoinedTowns-number)
-* [homes](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-homes-value)
-* [language](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-language-language-country)
-* [maxPlayershops](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-maxPlayershops-number)
-* [extendedInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-extendedInteraction-value)
-* [wildernessInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-wildernessInteraction-value)
-* [currency](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-currency-singular-plural)
-* [allowQuickshop](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-allowQuickshop-value)
-* [startAmount](https://github.com/catch441/Ultimate_Economy/wiki/Config/_edit#ue-config-startAmount-number)
+* [maxHomes](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxhomes-number)
+* [maxRentedDays](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxRentedDays-number)
+* [maxJobs](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxJobs-number)
+* [maxJoinedTowns](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxJoinedTowns-number)
+* [homes](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-homes-value)
+* [language](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-language-language-country)
+* [maxPlayershops](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxPlayershops-number)
+* [extendedInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-extendedInteraction-value)
+* [wildernessInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-wildernessInteraction-value)
+* [currency](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-currency-singular-plural)
+* [allowQuickshop](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-allowQuickshop-value)
+* [startAmount](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-startAmount-number)
 
 >### **`/ue-config maxHomes <number>`**
 > #### example:
