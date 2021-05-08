@@ -7,8 +7,8 @@ You can find all detailed information about towns [here](https://github.com/catc
 **By default admin commands can only be performed by a player with op permissions.**
 * [enable](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-enable-worldname)
 * [disable](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-disable-worldname)
-* [setFoundationPrice](https://github.com/catch441/Ultimate_Economy/wiki/Townworld/_edit#townworld-setfoundationprice-worldname-price)
-* [setExpandPrice](https://github.com/catch441/Ultimate_Economy/wiki/Townworld/_edit#townworld-setexpandprice-worldname-price)
+* [setFoundationPrice](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-setfoundationprice-worldname-price)
+* [setExpandPrice](https://github.com/catch441/Ultimate_Economy/wiki/Townworld#townworld-setexpandprice-worldname-price)
 
 >### **`/townworld enable <worldname>`**
 > #### example:
