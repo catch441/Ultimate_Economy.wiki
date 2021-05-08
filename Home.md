@@ -17,7 +17,7 @@ Please use Paper 1.16.5 Build 475 or newer to use rentshops. Many server provide
 ### Features:
 * [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
 * [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
-* [Townsystem](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
+* [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 * [Jobcenters](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 * [Jobs](https://github.com/catch441/Ultimate_Economy/wiki/Job)
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
