@@ -1,9 +1,5 @@
 ### [Startpage](https://github.com/catch441/Ultimate_Economy/wiki)
-### Getting Started
-* Getting started with jobs
-* Getting started with towns
-* Getting started with shops
-* Troubleshooting
+### [Getting Started](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started)
 ### Features
 * [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)    
    * [Adminshop](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop)   
@@ -18,7 +14,5 @@
 * [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 * [Change Log](https://github.com/catch441/Ultimate_Economy/wiki/Change-Log)
 * [Permissions](https://github.com/catch441/Ultimate_Economy/wiki/Permissions)
-### Else
-* [Getting Started](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started)
-* [How To](https://github.com/catch441/Ultimate_Economy/wiki/How-To)
+### Troubleshooting
 
