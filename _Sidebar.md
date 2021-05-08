@@ -10,8 +10,8 @@
 * [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 * [Town](https://github.com/catch441/Ultimate_Economy/wiki/Town)
 ### Player
-* [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 * [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
+### [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 ### [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
 ### [Change Log](https://github.com/catch441/Ultimate_Economy/wiki/Change-Log)
 ### Else
