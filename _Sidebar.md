@@ -6,8 +6,7 @@
 ### Jobsystem
 * [Jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 * [Job](https://github.com/catch441/Ultimate_Economy/wiki/Job)
-### Townsystem
-* [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
+### [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 * [Town](https://github.com/catch441/Ultimate_Economy/wiki/Town)
 ### Player
 * [Money](https://github.com/catch441/Ultimate_Economy/wiki/Money)
