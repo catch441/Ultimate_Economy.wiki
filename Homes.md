@@ -5,7 +5,7 @@ If you want to use the home system from a other plugin like Essentials, then you
 
 ## Player Commands
 **By default player commands can be performed by every player.**
-* [sethome](https://github.com/catch441/Ultimate_Economy/wiki/Homes/_edit#sethome-homename)
+* [sethome](https://github.com/catch441/Ultimate_Economy/wiki/Homes/sethome-homename)
 * [delhome](https://github.com/catch441/Ultimate_Economy/wiki/Homes/_edit#delhome-homename)
 * [home (tp)](https://github.com/catch441/Ultimate_Economy/wiki/Homes/_edit#home-homename)
 * [home (list)](https://github.com/catch441/Ultimate_Economy/wiki/Homes/_edit#home)
