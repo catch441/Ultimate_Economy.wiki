@@ -26,7 +26,7 @@ Every chunk is called a plot. When you create a new town, the towns owns one plo
 >* all every player commands
 
 > ### Member
-> Players can become a member by joining a town via the town manager villager of a certain town. The member cannot build or interact with the town. A Member have to buy a plot from the town. A ploc can be set for sale by a deputy or a mayor. If a member bought a plot then he can set his plot for sale too.# 
+> Players can become a member by joining a town via the town manager villager of a certain town. By default a player can only join one town. You can change this with the config [maxJoinedTowns](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-maxJoinedTowns-number). The member cannot build or interact with the town. A Member have to buy a plot from the town. A ploc can be set for sale by a deputy or a mayor. If a member bought a plot then he can set his plot for sale too. 
 >
 >* [setForSale](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-plot-setforsale-price)
 >* all every player commands
