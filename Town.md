@@ -1,41 +1,138 @@
 ![](https://drive.google.com/uc?export=view&id=11C1ZcqmiqcKxz2FNc_ZrPV3nJR8ToaB2)
-## Town mayor commands
+## What are towns?
+Towns can only be created inside an active townworld. A town is a area where only town members can interact with the environment. By default no player who is not a town member, can interact with doors and gates. You can enable interactions with doors and gates for every player with the config  [extendedInteraction](https://github.com/catch441/Ultimate_Economy/wiki/Config#ue-config-extendedInteraction-value).
+Every chunk is called a plot. When you create a new town, the towns owns one plot. You can expand the town with more plots.
+
+> ### Mayor
+> The mayor is the owner of the town. The player who creates the town is automatically the mayor of the town. The mayor can build on every town plot.
+>
+>* [delete](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-delete-townname)
+>* [addDeputy](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-adddeputy-townname-playername)
+>* [removeDeputy](https://github.com/catch441/Ultimate_Economy/wiki/Town#town--removedeputy-townname-playername)
+>* [rename](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-rename-old-name-new-name)
+>* all deputy commands
+>* all member commands
+>* all every player commands
+
+> ### Deputy
+> The deputy is nominated by the mayor. A town can have multiple deputies. A deputy can build on every town plot.
+>
+>* [expand](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-expand-townname)
+>* [setTownSpawn](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-settownspawn-townname)
+>* [bank](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-bank-townname)
+>* [moveTownManager](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-movetownmanager)
+>* [withdraw](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-withdraw-townname-amount)
+>* all member commands
+>* all every player commands
+
+> ### Member
+> Players can become a member by joining a town via the town manager villager of a certain town. The member cannot build or interact with the town. A Member have to buy a plot from the town. A ploc can be set for sale by a deputy or a mayor. If a member bought a plot then he can set his plot for sale too.# 
+>
+>* [setForSale](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-plot-setforsale-price)
+>* all every player commands
+
+> ### every Player
+>* [create](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-create-townname)
+>* [tp](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-tp-townname)
+>* [pay](https://github.com/catch441/Ultimate_Economy/wiki/Town#town-pay-townname-amount)
+
+## Commands
+
 >### **`/town delete <townname>`**
-> e.x. /town delete mytown
+> #### example:
+> /town delete mytown
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+
 >### **`/town addDeputy <townname> <playername>`**
-> e.x. /town addDeputy mytown catch441 <p>
-> The deputy has all permissions in the town like the owner except the permission to add other deputies and to delete the town.
+> #### example:
+> /town addDeputy mytown catch441
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+>* playername: string, then name of an online player
+
 >### **`/town  removeDeputy <townname> <playername>`**
-> e.x. /town removeDeputy mytown catch441
+> #### example:
+> /town removeDeputy mytown catch441
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+>* playername: string, then name of a deputy
+
 >### **`/town rename <old name> <new name>`**
-> e.x. /town rename mytown newtown
-***
-## Town mayor and deputiy commands
+> #### example:
+> /town rename mytown newtown
+> #### parameters:
+>* old name: string, the name of an existing town
+>* new name: string, a free town name
+
 >### **`/town expand <townname>`**
-> e.x. /town expand mytown <p>
-> The command can only executed in a active townworld and on a chunk that is connected to your town. This chunk will be added to your town. The price for the expanding will be payed from the town bank.
+> #### infos:
+>* Can only be executed in a active townworld and on a chunk connected to the town
+>* The chunk you are standing on will be added to your town.
+>* The expanding price will be payed from the town bank.
+> #### example:
+> /town expand mytown
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+
 >### **`/town setTownSpawn <townname>`**
-> e.x. /town setTownSpawn mytown <p>
-> Have to be executed in a townworld inside a town.
+> #### infos:
+>* Can only be executed in a townworld inside the town.
+> #### example:
+> /town setTownSpawn mytown
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+
 >### **`/town bank <townname>`**
-> e.x. /town bank mytown
+> #### infos:
+>* Shows the money amount of a town.
+> #### example:
+> /town bank mytown
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+
 >### **`/town moveTownManager`**
-> e.x. /town moveTownManager
-> Can only be executed inside a town.
+> #### infos:
+>* Can only be executed inside a town.
+> #### example:
+> /town moveTownManager
+
 >### **`/town withdraw <townname> <amount>`**
-> e.x. /town withdraw mytown 100 <p>
-> Withdraws money from a town back to you.
-***
-## Joined player commands
+> #### example:
+> /town withdraw mytown 100
+> #### parameters:
+>* townname: string, the name of an existing town
+>* amount: double, the money amount to withdraw from the town bank, use tabcomplete to see all valid values
+
 >### **`/town plot setForSale <price>`**
-> e.x. /town plot setForSale 10 <p>
-> Can be executed by the owner of the plot you are standing on. This command sets the chunk/plot you are standing on for sale. The command spawns a sale villager on your position where other players can buy this plot from you.
-***
-## Player commands
+> #### infos:
+>* Can only be executed by the owner of the plot you are standing on.
+>* Sets the plot you are standing on for sale
+>* Spawns a sale villager on your position where other players can buy this plot from you.
+> #### example:
+> /town plot setForSale 10
+> #### parameters:
+>* price: double, the sell price of the plot
+
 >### **`/town create <townname>`**
-> e.x. /town create mytown <p>
-> The command can only executed in a active townworld and on a free chunk.
+> #### infos:
+>* Can only executed in a active townworld and on a free chunk.
+>* Spawns a town manager villager on your position.
+>* You will be charged the town foundation price of the townworld.
+> #### example:
+> /town create mytown
+> #### parameters:
+>* townname: string, a free town name
+
 >### **`/town tp <townname>`**
-> e.x. /town tp mytown
+> #### example:
+> /town tp mytown
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+
 >### **`/town pay <townname> <amount>`**
-> e.x. /town pay mytown 10
+> #### example:
+> /town pay mytown 10
+> #### parameters:
+>* townname: string, the name of an existing town, use tabcomplete to see all valid values
+>* amount: double, the amount you want to pay to the town bank
