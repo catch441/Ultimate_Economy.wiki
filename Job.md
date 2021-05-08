@@ -56,8 +56,8 @@ There are no default jobs. You have to create your own jobs. I created some job 
 
 ## Admin Commands
 **By default admin commands can only be performed by a player with op permissions.**
->* [create](https://github.com/catch441/Ultimate_Economy/wiki/Job/_edit#jobcenter-job-create-jobname)
->* [delete](https://github.com/catch441/Ultimate_Economy/wiki/Job/_edit#jobcenter-job-delete-jobname)
+>* [create](https://github.com/catch441/Ultimate_Economy/wiki/Job/#jobcenter-job-create-jobname)
+>* [delete](https://github.com/catch441/Ultimate_Economy/wiki/Job/#jobcenter-job-delete-jobname)
 >* [addItem](https://github.com/catch441/Ultimate_Economy/wiki/Job#jobcenter-job-additem-jobname-material-price)
 >* [removeItem](https://github.com/catch441/Ultimate_Economy/wiki/Job#jobcenter-job-removeitem-jobname-material)
 >* [addMob](https://github.com/catch441/Ultimate_Economy/wiki/Job#jobcenter-job-addmob-jobname-entitytype-killprice)
