@@ -26,8 +26,33 @@ There are no default jobs. You have to create your own jobs. I created some job 
 >* [addFisher](https://github.com/catch441/Ultimate_Economy/wiki/Job#jobcenter-job-addfisher-jobname-loottype-price)
 >* [removeFisher](https://github.com/catch441/Ultimate_Economy/wiki/Job#jobcenter-job-removefisher-jobname-fishtreasurejunk)
 
-Only generated blocks
-In Survival mode
+## Player Commands
+**By default player commands can be performed by every player.**
+* [jobList](https://github.com/catch441/Ultimate_Economy/wiki/Job#joblist)
+* [jobInfo](https://github.com/catch441/Ultimate_Economy/wiki/Job#jobInfo-jobname)
+* [myJobs](https://github.com/catch441/Ultimate_Economy/wiki/Job#myJobs)
+
+>### **`/jobList`**
+> #### infos:
+>* Lists all available jobs on the server.
+> #### example:
+> /jobList
+
+>### **`/jobInfo <jobname>`**
+> #### infos:
+>* Lists all blocks/plants/mobs with the incomings of the job
+> #### infos:
+> /jobInfo miner
+> #### parameters:
+>* jobname: string, the name of an existing job
+
+>### **`/myJobs`**
+> #### infos:
+>* Lists all jobs you joined.
+> #### example:
+> /myJobs
+
+***
 
 ## Admin Commands
 **By default admin commands can only be performed by a player with op permissions.**
