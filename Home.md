@@ -22,7 +22,7 @@ Please use Paper 1.16.5 Build 475 or newer to use rentshops. Many server provide
 * [Jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 * [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
-* buyable spawners in Shopvillager shops
+* buyable spawners
 ### You want to add a new language?
 Translate the messages in the file in your language and I will add it to the plugin.
 http://www.mediafire.com/file/32tacaaqinlydnl/MessagesBundle_en_US.properties
