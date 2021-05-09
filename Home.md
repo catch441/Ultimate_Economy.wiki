@@ -13,6 +13,7 @@ This plugin has vault support. It hooks into vault as economy plugin. If there a
 ## Known Issues
 * The rentshops thow an MethodNotFoundError in the server log <P>
 Please use Paper 1.16.5 Build 475 or newer to use rentshops. Many server providers offers the option to upload a custom server version. Download the newest version from [here](https://papermc.io/downloads)
+* rentshops expire to fast
 ***
 
 ### Features:
