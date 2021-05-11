@@ -1,3 +1,17 @@
+## Version 1.2.8 (not released yet)
+### New features
+* changeable villager biome type
+* GUI to change profession, biome type, inventory size
+    * /\<shoptype\> customize \<shopname\>
+
+### Changes
+* removed /\<shoptype\> changeProfession -> use the customize GUI instead
+* removed /\<shoptype\> resize -> use the customize GUI instead
+### Bugfixes
+* rentshops now uses a RL day (24h) as day reference not the ingame day
+
+***
+
 ## Version 1.2.7b
 ### Bugfixes
 * fixed wrong bank scoreboard money amount
