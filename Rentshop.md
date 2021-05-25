@@ -42,3 +42,11 @@ A rentshop is a rentable playershop. A player can rent the shop for a period of 
 > /rentshop move myshop
 > #### parameters:
 >* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
+
+> ### **`/rentshop editShop <shopname>`**
+> #### info:
+>* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shops#shop-editor-gui)
+> #### example:
+> /rentshop editShop RentShop#R0
+> #### parameters:
+>* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
