@@ -3,6 +3,10 @@
 * changeable villager biome type
 * GUI to change profession, biome type, inventory size of shops
     * /\<shoptype\> editShop \<shopname\> and then click on the crafting table
+* portuguese language pack
+    * /ue-config language pt BR
+* swabian language pack (accent from south germany)
+    * /ue-config language sw DE
 
 ### Changes
 * removed /\<shoptype\> changeProfession -> use the customize GUI instead
