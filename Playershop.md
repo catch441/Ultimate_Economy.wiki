@@ -66,7 +66,7 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 
 > ### **`/playershop editShop <shopname>`**
 > #### info:
->* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI)
+>* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shops#shop-editor-gui)
 > #### example:
 > /playershop editShop myshop
 > #### parameters:
