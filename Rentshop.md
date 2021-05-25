@@ -42,12 +42,3 @@ A rentshop is a rentable playershop. A player can rent the shop for a period of 
 > /rentshop move myshop
 > #### parameters:
 >* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
-
->### **`/rentshop resize <shopname> <new size>`**
-> #### info:
->* Only possible, if the shop is not rented.
-> #### example:
-> /playershop resize myshop 9
-> #### parameters:
->* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
->* new size: integer, multiple of 9, max is 54
