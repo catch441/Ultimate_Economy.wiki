@@ -20,6 +20,6 @@ Now you see this: <p>
 
 Now you can click on a empty slot to add a new item or select a occupied slot and edit a item.
 After clicking on a item you see this: <p>
-![](https://drive.google.com/uc?export=view&id=1a37JyJrw3-Gucis4-JsD87HoMaZCB2Qd)
+![](https://drive.google.com/uc?export=view&id=1UnB3ipNJvJ7g7_HInpdPSth8_DECzpx5)
 
 You can select a item via a click on a item in you inventory. If you click on a other item, the selected item changes. You cannot add spawners with this editor. For spawners use the command. The green thing is the sellprice and the red one is the buyprice.
