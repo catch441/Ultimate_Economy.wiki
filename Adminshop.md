@@ -28,8 +28,6 @@ You can disable this restriction with the config [allowQuickshop](https://github
 * [delete](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-delete-shopname)
 * [move](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-move-shopname)
 * [rename](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-rename-oldname-newname)
-* [resize](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-rename-shopname-newsize)
-* [changeProfession](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-changeProfession-shopname-profession)
 * [editShop](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-editShop-shopname)
 * [addSpawner](https://github.com/catch441/Ultimate_Economy/wiki/Adminshop#adminshop-addSpawner-shopname-entityType-slot-buyPrice)
 
@@ -58,20 +56,6 @@ You can disable this restriction with the config [allowQuickshop](https://github
 > #### parameters:
 >* oldname: the name of an existing adminshop
 >* newname: string, invalid char is _
-
-> ### **`/adminshop resize <shopname> <newsize>`** 
-> #### example:
-> /adminshop resize myshop 9
-> #### parameters:
->* shopname: string, the name of an existing adminshop
->* newsize: integer, multiple of 9, max is 54
-
-> ### **`/adminshop changeProfession <shopname> <profession>`**
-> #### example:
-> /adminshop changeProfession myshop farmer
-> #### parameters:
->* shopname: string, the name of an existing adminshop
->* profession: string, valid villager profession, use tabcomplete to see all valid values
 
 > ### **`/adminshop editShop <shopname>`**
 > #### info:
