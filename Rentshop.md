@@ -4,16 +4,7 @@ A rentshop is a rentable playershop. A player can rent the shop for a period of 
 
 ## Player Commands
 **By default player commands can be performed by the owner of a rented shop.**
-* [changeProfession](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-changeProfession-shopname-profession)
 * [rename](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-rename-shopname-newname)
-* [editShop](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-editShop-shopname)
-
->### **`/rentshop changeProfession <shopname> <profession>`**
-> #### example:
-> /rentshop changeProfession shop#R0 farmer
-> #### parameters:
->* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
->* profession: valid villager profession, use tabcomplete to see all valid values
 
 >### **`/rentshop rename <shopname> <newname>`**
 > #### example:
@@ -22,13 +13,6 @@ A rentshop is a rentable playershop. A player can rent the shop for a period of 
 >* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
 >* newname: string, invalid char is _
 
->### **`/rentshop editShop <shopname>`**
-> #### info:
->* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shop-Editor-GUI)
-> #### example:
-> /playershop editShop shop#R0
-> #### parameters:
->* shopname: string, the name of an existing rentshop, use tabcomplete to find valid values
 ***
 
 ## Admin Commands
@@ -36,7 +20,7 @@ A rentshop is a rentable playershop. A player can rent the shop for a period of 
 * [create](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-create-size-rentalfee24h)
 * [delete](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-delete-shopname)
 * [move](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-move-shopname)
-* [resize](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-resize-shopname-newsize)
+* [editShop](https://github.com/catch441/Ultimate_Economy/wiki/Rentshop#rentshop-editShop-shopname)
 
 >### **`/rentshop create <size> <rentalFee/24h>`**
 > #### example:
