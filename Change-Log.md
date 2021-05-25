@@ -1,4 +1,4 @@
-## Version 1.2.8 (not released yet)
+## Version 1.2.8
 ### New features
 * changeable villager biome type
 * GUI to change profession, biome type, inventory size of shops
