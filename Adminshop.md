@@ -59,7 +59,7 @@ You can disable this restriction with the config [allowQuickshop](https://github
 
 > ### **`/adminshop editShop <shopname>`**
 > #### info:
->* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
+>* Opens the shop [editor GUI](https://github.com/catch441/Ultimate_Economy/wiki/Shops#shop-editor-gui)
 >* To add spawners, use the addSpawner command
 > #### example:
 > /adminshop editShop myshop
