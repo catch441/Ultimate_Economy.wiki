@@ -19,8 +19,6 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 * [delete](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-delete-shopname)
 * [move](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-move-shopname)
 * [rename](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-rename-oldname-newname)
-* [resize](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-resize-shopname-newsize)
-* [changeProfession](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-changeProfession-shopname-profession)
 * [changeOwner](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-changeOwner-shopname-new-owner)
 * [editShop](https://github.com/catch441/Ultimate_Economy/wiki/Playershop#playershop-editShop-shopname)
 
@@ -55,24 +53,6 @@ To fill items into the stock of a playershop (as shop owner) just sell the items
 > #### parameters:
 >* shopname: string, the name of an existing playershop with the player as owner
 >* newname: string, a free shopname, invalid char is _
-
-> ### **`/playershop resize <shopname> <newsize>`**
-> #### info:
->* Can only be performed by the shop owner.
-> #### example:
-> /playershop resize myshop 9
-> #### parameters:
->* shopname: string, the name of an existing playershop with the player as owner
->* newsize: integer, multiple of 9, max is 54
-
-> ### **`/playershop changeProfession <shopname> <profession>`**
-> #### info:
->* Can only be performed by the shop owner.
-> #### example:
-> /playershop changeProfession myshop farmer
-> #### parameters:
->* shopname: string, the name of an existing playershop with the player as owner
->* profession: string, valid villager profession, use tabcomplete to see all valid values
 
 > ### **`/playershop changeOwner <shopname> <new owner>`**
 > #### info:
