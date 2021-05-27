@@ -6,6 +6,8 @@
 * Max joined towns: 1
 * Max playershops per player: 3
 * Start amount: 0.0
+* wilderness interaction: false
+* extended interaction: false
 * allow quickshop: false
 * homes: true (enabled)
 
