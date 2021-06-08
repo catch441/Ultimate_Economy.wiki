@@ -16,7 +16,7 @@ This plugin has vault support. It hooks into vault as economy plugin. If there a
 
 ### Features:
 * [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
-* Money
+* [Money] (https://github.com/catch441/Ultimate_Economy/wiki/Bank)
 * [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
 * [Jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
