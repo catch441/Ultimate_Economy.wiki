@@ -16,12 +16,15 @@ This plugin has vault support. It hooks into vault as economy plugin. If there a
 
 ### Features:
 * [Shops](https://github.com/catch441/Ultimate_Economy/wiki/Shops)
+* [Getting started with Shops](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-shops)
 * [Money](https://github.com/catch441/Ultimate_Economy/wiki/Bank)
 * [Townworld](https://github.com/catch441/Ultimate_Economy/wiki/Townworld)
+* [Getting started with Towns](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-towns)
 * [Jobcenter](https://github.com/catch441/Ultimate_Economy/wiki/Jobcenter)
+* [Getting started with Jobs](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-jobs)
 * [Homes](https://github.com/catch441/Ultimate_Economy/wiki/Homes)
 * [Config](https://github.com/catch441/Ultimate_Economy/wiki/Config)
-* buyable spawners
+* Buyable Spawners
 ### You want to add a new language?
 Translate the messages in the file in your language and I will add it to the plugin.
 http://www.mediafire.com/file/32tacaaqinlydnl/MessagesBundle_en_US.properties
