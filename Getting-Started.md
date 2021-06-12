@@ -2,9 +2,9 @@
 
 This guide is intended to help OPs and Admins determining the correct order of steps and options for their servers, and answer questions like "where do I start" and "which kind of shop should I use." For more details on each command group, see the related section(s) of the wiki.
 
-* [Getting started with jobs](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-jobs)
-* [Getting started with towns](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-towns)
-* [Getting started with shops](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-shops)
+* [Getting started with Jobs](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-jobs)
+* [Getting started with Towns](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-towns)
+* [Getting started with Shops](https://github.com/catch441/Ultimate_Economy/wiki/Getting-Started#getting-started-with-shops)
 
 ***
 
